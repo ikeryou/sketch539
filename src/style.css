@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.js-svh {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 100svh;
+  pointer-events: none;
+}
+
+.js-lvh {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: max(100dvh, 100lvh);
+  pointer-events: none;
+}
+
+body {
+  font-family: monospace;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+html, body {
+  background-color: #000;
+}
+
+.js-tgSVG {
+  position: fixed;
+  top: 0;
+  left: -9999px;
+  z-index: 9999;
+}
+
+.s-gpu {
+  will-change: transform;
+}
+
+main {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: max(100lvh, 100dvh);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.l-tg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  color: #fff;
+  white-space: nowrap;
+  font-size: 250px;
+  font-family: "Anton", sans-serif;
+  letter-spacing: 0em;
+
+  overflow: hidden;
+
+  /* border: 1px solid #fff; */
+}
+
+.l-tg div {
+  /* background-color: #FF00FF; */
+}
+
+
+.l-height {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 300vh;
+}
+
+.l-debug {
+  position: fixed;
+  top: 100px;
+  left: 0;
+  background-color: #000;
+  color: #FFF;
+  font-size: 12px;
+  display: none;
+}
+.l-info {
+  font-family: 'Source Code Pro', monospace;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  color: #fff;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  z-index: 9999;
+}
+
+.l-info h1 {
+  font-size: 16px;
+  line-height: 1;
+  background-color: #000;
+}
+.l-info-links {
+  font-size: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+.l-info a {
+  color: inherit;
+  background-color: #0000FF;
+  text-decoration: none;
+}
+.l-info a:hover {
+  background-color:transparent;
+}
+
+.l-main-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.l-main-list-item {
+  font-size: 32px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.l-main-list-item:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width:768px) {
+
+  .l-tg {
+    font-size: 30vw;
+  }
+}
